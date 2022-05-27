@@ -1,3 +1,12 @@
+# /welcome
+## Splash Page
+* API Routes
+  * GET `/api/login` View login page
+  * POST `/api/login` Login as an existing user
+  * GET `/api/signup` View signup page
+  * POST `/api/signup` Sign up for an account
+
+
 # /photos
 ## Photos
 * API Routes
