@@ -27,5 +27,10 @@
   * GET `/api/collections`  View your collections
   * POST `/api/collections`  Create a new collection
   * PUT `/api/collection/:collectionId`  Update a collection's name/description (Bonus, Priority 1)
-  * DELETE `/api/collection/:collectionId` Delete a collection
+
+# /collection/:id
+### Collection Detail
+  * GET `/api/:collectionId` View a collection
+  * DELETE `/api/:collectionId` Delete a collection
   * DELETE `/api/:collectionId/:photoId` Delete a photo from a collection (Bonus, Priority 2)
+  * PUT `/api/:collectionId/` Update a collection's name/description (Bonus, Priority 3)
