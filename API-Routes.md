@@ -26,7 +26,7 @@
   * Update a selected collection
 
 ## Comments (Bonus)
-* POST `/api/photos`
+* POST `/api/comments`
   * Post a comment
-* DELETES `/api/photos/:commentId`
+* DELETE `/api/comments/:commentId`
   * Delete a comment
