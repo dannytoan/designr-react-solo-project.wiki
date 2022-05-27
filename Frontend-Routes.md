@@ -2,7 +2,8 @@
 * Links
   * `/login` Opens Login Modal
   * `/signup` Navigate to Sign Up page if user is not logged in
-  * `/collections` Navigate to collections page view all collections
+  * `/collections` Navigate to Collections page view all collections
+  * `/photos` Navigate to Photos page to view all photos
 
 # /welcome
 ### Splash Page
