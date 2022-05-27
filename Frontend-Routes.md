@@ -23,3 +23,9 @@
   * Delete selected collection
 * PUT `/api/collection/:id` (bonus)
   * Update a selected collection
+
+## Comments (Bonus)
+* POST `/api/photos`
+  * Post a comment
+* DELETES `/api/photos/:commentId`
+  * Delete a comment
