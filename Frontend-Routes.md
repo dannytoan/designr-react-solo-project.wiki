@@ -1,6 +1,7 @@
-## /welcome (splash page)
-* Login
-* Signup
+## Splash Page
+* GET `/api/`
+  * Login
+  * Signup
 
 ## Images
 * GET `/api/photos`
