@@ -34,6 +34,8 @@
   * GET `/api/photo/:id`  View the selected photo
   * DELETE `/api/photo/:id`  Delete the selected photo
   * PUT `/api/photo/:id`  Update the selected photo's description
+  * POST `/api/comments` Create a comment (Bonus)
+  * DELETE `/api/comments` Delete a comment (Bonus)
 
 # /collections
 ### Collections (Albums)
