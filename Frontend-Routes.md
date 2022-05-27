@@ -1,3 +1,9 @@
+### Navigation Bar
+* Links
+  * `/login` Opens Login Modal
+  * `/signup` Navigate to Sign Up page if user is not logged in
+  * `/collections` Navigate to collections page view all collections
+
 # /welcome
 ### Splash Page
 * API Routes
@@ -9,6 +15,8 @@
 
 # /photos
 ### Photos
+* Links
+  * `/photo/:id` Navigate to a selected photo
 * API Routes
   * GET `/api/photos`  View all photos
   * POST `/api/photos` Submit a new photo
@@ -23,6 +31,8 @@
 
 # /collections
 ### Collections (Albums)
+* Links
+  * `/collections/:collectionId` Navigate to a specific collection
 * API Routes
   * GET `/api/collections`  View your collections
   * POST `/api/collections`  Create a new collection
