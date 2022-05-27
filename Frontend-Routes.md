@@ -1,5 +1,5 @@
 # /welcome
-## Splash Page
+### Splash Page
 * API Routes
   * GET `/api/login` View login page
   * POST `/api/login` Login as an existing user
@@ -8,21 +8,21 @@
 
 
 # /photos
-## Photos
+### Photos
 * API Routes
   * GET `/api/photos`  View all photos
   * POST `/api/photos` Submit a new photo
   * DELETE `/api/photo/:photoId` Delete a photo
 
 # /photo/:id
-## Photo Detail
+### Photo Detail
 * API Routes
   * GET `/api/photo/:id`  View the selected photo
   * DELETE `/api/photo/:id`  Delete the selected photo
   * PUT `/api/photo/:id`  Update the selected photo's description
 
 # /collections
-## Collections (Albums)
+### Collections (Albums)
 * API Routes
   * GET `/api/collections`  View your collections
   * POST `/api/collections`  Create a new collection
