@@ -26,7 +26,6 @@
 * API Routes
   * GET `/api/photos`  View all photos
   * POST `/api/photos` Submit a new photo
-  * DELETE `/api/photo/:photoId` Delete a photo
 
 # /photo/:id
 ### Photo Detail
