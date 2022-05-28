@@ -47,7 +47,7 @@
 
 # /collection/:id
 ### Collection Detail
-  * GET `/api/:collectionId` View a collection
-  * DELETE `/api/:collectionId` Delete a collection
-  * DELETE `/api/:collectionId/:photoId` Delete a photo from a collection (Bonus, Priority 2)
-  * PUT `/api/:collectionId/` Update a collection's name/description (Bonus, Priority 3)
+  * GET `/api/collection/:collectionId` View a collection
+  * DELETE `/api/collection/:collectionId` Delete a collection
+  * DELETE `/api/collection/:collectionId/:photoId` Delete a photo from a collection (Bonus, Priority 2)
+  * PUT `/api/collection/:collectionId/` Update a collection's name/description (Bonus, Priority 3)
